@@ -27,6 +27,7 @@ gets faster as you level up.
 
 ## Requirements
 - [Rust](https://www.rust-lang.org/tools/install) (cargo)
+- Brain
 
 ## Build & Run
 ​```bash
