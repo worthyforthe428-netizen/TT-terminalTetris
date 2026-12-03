@@ -33,5 +33,5 @@ gets faster as you level up.
 ​```bash
 git clone https://github.com/worthyforthe428-netizen/TT-terminalTetris.git
 cd TT-terminalTetris
-cargo run --release
+cargo run 
 ​```
